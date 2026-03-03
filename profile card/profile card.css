@@ -1,0 +1,81 @@
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #f7c6e0, #c7b8ff);
+    font-family: Arial, sans-serif;
+}
+
+#card {
+    width: 420px;
+    background: white;
+    border-radius: 20px;
+    padding: 20px;
+    position: relative;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.team {
+    color: #ff4fa3;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.content {
+    display: flex;
+    gap: 20px;
+}
+
+.profile-img {
+    width: 160px;
+    height: 200px;
+    border-radius: 15px;
+    object-fit: cover;
+    border: 5px solid #f7c6e0;
+}
+
+.info {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.name {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.detail {
+    margin: 5px 0;
+    padding: 5px 0;
+    border-bottom: 1px solid #ddd;
+    font-size: 14px;
+}
+
+.footer {
+    margin-top: 15px;
+    padding-top: 10px;
+    border-top: 2px solid #eee;
+    font-size: 13px;
+}
+
+.email,
+.ig {
+    margin: 5px 0;
+}
+
+.quote {
+    margin-top: 10px;
+    font-style: italic;
+    color: #555;
+}
